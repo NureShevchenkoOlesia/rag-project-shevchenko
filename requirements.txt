@@ -1,0 +1,6 @@
+# Planned dependencies for labs 2–5; install on Python 3.11.
+requests
+beautifulsoup4
+sentence-transformers
+chromadb
+ollama
