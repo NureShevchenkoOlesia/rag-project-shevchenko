@@ -1,0 +1,162 @@
+[
+  {
+    "query": "What produces the radio emission of neutral hydrogen in a dark galaxy?",
+    "results": [
+      {
+        "chunk_id": "astronomy-q51322-c0001",
+        "similarity": 0.5585145354270935,
+        "title": "What accounts for a Lyman-break for all wavelengths shorter than 91.2nm if the Lyman limit is the highest energy photon that neutral hydrogen absorbs?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/51322/what-accounts-for-a-lyman-break-for-all-wavelengths-shorter-than-91-2nm-if-the-l/51324#51324",
+        "excerpt": "hydrogen can absorb light from a photon emitted with wavelength shorter than 912 Angstroms if this wavelength is precisely the highest energy photon hydrogen can absorb. So my question is: How can there exist a wide drop-out in the spectrum"
+      },
+      {
+        "chunk_id": "astronomy-q55841-c0000",
+        "similarity": 0.549264669418335,
+        "title": "How are we observing the newly discovered \"dark galaxy\" J0613+52, if it has no stars and is so far away from other galaxies?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/55841/how-are-we-observing-the-newly-discovered-dark-galaxy-j061352-if-it-has-no-s/55842#55842",
+        "excerpt": "How are we observing the newly discovered \"dark galaxy\" J0613+52, if it has no stars and is so far away from other galaxies? I just came across a New York Times article talking about a newly found Low Surface Brightness (LSB) galaxy (also c"
+      },
+      {
+        "chunk_id": "astronomy-q51322-c0000",
+        "similarity": 0.5491328239440918,
+        "title": "What accounts for a Lyman-break for all wavelengths shorter than 91.2nm if the Lyman limit is the highest energy photon that neutral hydrogen absorbs?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/51322/what-accounts-for-a-lyman-break-for-all-wavelengths-shorter-than-91-2nm-if-the-l/51324#51324",
+        "excerpt": "What accounts for a Lyman-break for all wavelengths shorter than 91.2nm if the Lyman limit is the highest energy photon that neutral hydrogen absorbs? From this description of Lyman-break galaxies, I don't understand how: ...radiation at hi"
+      },
+      {
+        "chunk_id": "astronomy-q54682-c0001",
+        "similarity": 0.5434369444847107,
+        "title": "Is it possible to detect lyman alpha blobs (LABs) with the lyman-break method?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/54682/is-it-possible-to-detect-lyman-alpha-blobs-labs-with-the-lyman-break-method/54689#54689",
+        "excerpt": "locally either by numerous smaller galaxies or even accreting gas that cools. The Lyα flux is very low, typically falling below $\\sim10^{-19}\\,\\mathrm{erg}\\,\\mathrm{s}^{-1}\\,\\mathrm{cm}^{-2}\\,\\mathrm{arcsec}^{-2}$ farther away than $\\sim 10"
+      },
+      {
+        "chunk_id": "astronomy-q51322-c0003",
+        "similarity": 0.5429962277412415,
+        "title": "What accounts for a Lyman-break for all wavelengths shorter than 91.2nm if the Lyman limit is the highest energy photon that neutral hydrogen absorbs?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/51322/what-accounts-for-a-lyman-break-for-all-wavelengths-shorter-than-91-2nm-if-the-l/51324#51324",
+        "excerpt": "in the early Universe), then it will be absorbed after all. The Lyman alpha forest This effect it more pronounced for Lyman alpha photons, i.e. the bound-bound transition from the ground state to the first excited state. For this line, only"
+      }
+    ]
+  },
+  {
+    "query": "Can the Moon stay above the horizon for two weeks at a pole?",
+    "results": [
+      {
+        "chunk_id": "astronomy-q57586-c0000",
+        "similarity": 0.619564950466156,
+        "title": "What is the longest time the Moon can stay in the sky?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/57586/what-is-the-longest-time-the-moon-can-stay-in-the-sky/57591#57591",
+        "excerpt": "What is the longest time the Moon can stay in the sky? It is known that in northern latitudes the Moon, like the sun, can remain in the sky for a long time, a week or more. What is the longest time the Moon can stay in the sky? In the polar"
+      },
+      {
+        "chunk_id": "astronomy-q57586-c0002",
+        "similarity": 0.6130843758583069,
+        "title": "What is the longest time the Moon can stay in the sky?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/57586/what-is-the-longest-time-the-moon-can-stay-in-the-sky/57591#57591",
+        "excerpt": "in this answer. (The altitude at the South Pole is 2.835 km). Horizons also computes the times of moonrise and moonset. It claims that the Moon is visible when its elevation is ~1.88°; I'm not sure where that extra degree comes from. But an"
+      },
+      {
+        "chunk_id": "astronomy-q57586-c0001",
+        "similarity": 0.5921788811683655,
+        "title": "What is the longest time the Moon can stay in the sky?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/57586/what-is-the-longest-time-the-moon-can-stay-in-the-sky/57591#57591",
+        "excerpt": "is generally not equal to the time that it's below the horizon. The difference is greatest when a lunistice (maximum or minimum declination) occurs near lunar perigee. Here's a plot spanning from 2021-Jan-02 to 2038-Jun-29 showing the time "
+      },
+      {
+        "chunk_id": "astronomy-q59919-c0000",
+        "similarity": 0.5439543724060059,
+        "title": "Does the terrain around the South Pole interrupt the circle the Sun makes on the equinox?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/59919/does-the-terrain-around-the-south-pole-interrupt-the-circle-the-sun-makes-on-the/59933#59933",
+        "excerpt": "Does the terrain around the South Pole interrupt the circle the Sun makes on the equinox? A recent answer stated that if you stand at the poles you'll see the Sun hover eerily slightly above the horizon due to refraction and circle all the "
+      },
+      {
+        "chunk_id": "astronomy-q55704-c0004",
+        "similarity": 0.5436574816703796,
+        "title": "Geometric effect on sun's position in the sky at the equator",
+        "answer_url": "https://astronomy.stackexchange.com/questions/55704/geometric-effect-on-suns-position-in-the-sky-at-the-equator/55712#55712",
+        "excerpt": "when rising is still shown by Figure 1 (always 6h) and Figure 2 (depends on the declination). But the Moon requires approximately 25 hour to rotate through 360 degrees (24h RA). Therefore, the time between moonrise and reaching the meridian"
+      }
+    ]
+  },
+  {
+    "query": "Why does the boundary of a civil time zone not follow longitude?",
+    "results": [
+      {
+        "chunk_id": "astronomy-q59305-c0000",
+        "similarity": 0.5874578952789307,
+        "title": "UTC Time, navigation. Why are the time zones not following perfect meridian circles for longitude?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/59305/utc-time-navigation-why-are-the-time-zones-not-following-perfect-meridian-circ/59312#59312",
+        "excerpt": "UTC Time, navigation. Why are the time zones not following perfect meridian circles for longitude? Why are these meridian lines for time not following straight up and down every n (15 deg) from the poles of earth? Does it have something to "
+      },
+      {
+        "chunk_id": "astronomy-q59305-c0001",
+        "similarity": 0.5187272429466248,
+        "title": "UTC Time, navigation. Why are the time zones not following perfect meridian circles for longitude?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/59305/utc-time-navigation-why-are-the-time-zones-not-following-perfect-meridian-circ/59312#59312",
+        "excerpt": "spot on the map, and high noon at the prime meridian. But they are not actually indicating detailed information about the time difference between local high noon and high noon at the prime meridian. The calculation of longitude from \"the ti"
+      },
+      {
+        "chunk_id": "astronomy-q59305-c0005",
+        "similarity": 0.47263622283935547,
+        "title": "UTC Time, navigation. Why are the time zones not following perfect meridian circles for longitude?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/59305/utc-time-navigation-why-are-the-time-zones-not-following-perfect-meridian-circ/59312#59312",
+        "excerpt": "time relative to solar meridian crossings throughout the year. From https://en.wikipedia.org/wiki/Equation_of_time This means that if you synchronize your clock with a meridian crossing in Greenwhich at -10 or so when the plot crosses zero "
+      },
+      {
+        "chunk_id": "astronomy-q59593-c0000",
+        "similarity": 0.4668024182319641,
+        "title": "Why on the March 20, 2025 equinox does the sun rise due east at the equator but increasingly northerly as an observer travels north?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/59593/why-on-the-march-20-2025-equinox-does-the-sun-rise-due-east-at-the-equator-but/59602#59602",
+        "excerpt": "Why on the March 20, 2025 equinox does the sun rise due east at the equator but increasingly northerly as an observer travels north? My source is the Suncalc.org calculator. Assuming the calculator is correct, then during the equinox and at"
+      },
+      {
+        "chunk_id": "astronomy-q55703-c0009",
+        "similarity": 0.45671892166137695,
+        "title": "Elevation difference of analemmas' taken at different hours and the reason for the tendency of analemmas' being slanted with deviation from the noon",
+        "answer_url": "https://astronomy.stackexchange.com/questions/55703/elevation-difference-of-analemmas-taken-at-different-hours-and-the-reason-for-t/55912#55912",
+        "excerpt": "as previously mentioned), which can be observed at early or late hours from locations other than the geographical poles or the equator. This apparent slant of the North-South axis of the analemma means that it is oblique to the observer's a"
+      }
+    ]
+  },
+  {
+    "query": "How does human artificial lighting affect earthshine?",
+    "results": [
+      {
+        "chunk_id": "astronomy-q57638-c0003",
+        "similarity": 0.633280336856842,
+        "title": "Has earthshine in fact increased since lights (say 1900); that is to say can we measure or has there been a measurable increase? What are the numbers?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/57638/has-earthshine-in-fact-increased-since-lights-say-1900-that-is-to-say-can-we/57647#57647",
+        "excerpt": "about 20% of global electricity consumption (which is $\\sim$ 2.5 terawatt-hours per year, or $\\sim 3 \\times 10^{12}$ watts) is used for lighting. If that were all incandescent, then only about 10% would be in the form of visible light; even"
+      },
+      {
+        "chunk_id": "astronomy-q57638-c0002",
+        "similarity": 0.5560694932937622,
+        "title": "Has earthshine in fact increased since lights (say 1900); that is to say can we measure or has there been a measurable increase? What are the numbers?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/57638/has-earthshine-in-fact-increased-since-lights-say-1900-that-is-to-say-can-we/57647#57647",
+        "excerpt": "the global cloud patterns on Earth change and so does the Earth's albedo, especially with the seasonal changes in snow/ice cover and orbital tilt of the Earth. Ultimately, $F_{T}$ will also change appreciably as the Earth rotates and differ"
+      },
+      {
+        "chunk_id": "astronomy-q57638-c0000",
+        "similarity": 0.5283712148666382,
+        "title": "Has earthshine in fact increased since lights (say 1900); that is to say can we measure or has there been a measurable increase? What are the numbers?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/57638/has-earthshine-in-fact-increased-since-lights-say-1900-that-is-to-say-can-we/57647#57647",
+        "excerpt": "Has earthshine in fact increased since lights (say 1900); that is to say can we measure or has there been a measurable increase? What are the numbers? Three questions, How would, or how is commonly, earthshine best stated (absolute magnitud"
+      },
+      {
+        "chunk_id": "astronomy-q57638-c0001",
+        "similarity": 0.4962499141693115,
+        "title": "Has earthshine in fact increased since lights (say 1900); that is to say can we measure or has there been a measurable increase? What are the numbers?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/57638/has-earthshine-in-fact-increased-since-lights-say-1900-that-is-to-say-can-we/57647#57647",
+        "excerpt": "part of (say tonight's) moon would, I think, also include some earthshine - is that the case or is that extra far too small to be evaluated/distinguished? enter image description here enter image description here Let me see if I can at leas"
+      },
+      {
+        "chunk_id": "astronomy-q51886-c0002",
+        "similarity": 0.4460543990135193,
+        "title": "Is the solar system barycenter affecting the Earth weather?",
+        "answer_url": "https://astronomy.stackexchange.com/questions/51886/is-the-solar-system-barycenter-affecting-the-earth-weather/51898#51898",
+        "excerpt": "a 90° angle, and another at a 30° angle. The one at a shallower angle covers twice as much area with the same amount of light energy. So when the horizontal angle is 30° (vertical angle = 60°) each unit of area gets half as much energy as w"
+      }
+    ]
+  }
+]

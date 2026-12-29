@@ -1,0 +1,4 @@
+# Python 3.11 recommended; use a local CPU on Apple Silicon.
+sentence-transformers>=3.0,<6
+chromadb>=1.0.20,<2
+numpy>=1.26,<3

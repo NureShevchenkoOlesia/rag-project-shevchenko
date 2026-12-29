@@ -1,0 +1,29 @@
+{
+  "generated_utc": "2026-12-29T19:46:18.482715+00:00",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "cpu",
+  "dimension": 384,
+  "max_seq_length": 256,
+  "encoding_method": "recursive-word-char-split-token-checked-weighted-normalized-mean-v2",
+  "number_of_chunks": 2299,
+  "number_of_vectors": 2299,
+  "split_chunks": 1652,
+  "encoder_segments": 4374,
+  "float32_vector_bytes": 3531264,
+  "encoding_seconds": 51.26035966699783,
+  "selected_index_bytes": 50294564,
+  "corpus_sha256": "b0f0c393825cf421c9c02b6efc00e3c115da0eb2722b219def28470d51180b63",
+  "evaluation_count": 20,
+  "metric": "cosine",
+  "hnsw_ef_construction": 100,
+  "hnsw_max_neighbors": 16,
+  "selected_ef_search": 50,
+  "selected_collection_path": "lab3-20261229T194514-147778Z/ef-50",
+  "python": "3.11.13",
+  "versions": {
+    "sentence-transformers": "5.7.0",
+    "chromadb": "1.5.9",
+    "torch": "2.16.0",
+    "numpy": "2.4.6"
+  }
+}

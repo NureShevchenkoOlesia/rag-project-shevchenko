@@ -1,0 +1,1847 @@
+{
+  "selection_rule": "max Recall@5, then Recall@10, then lower ef_search",
+  "experiments": [
+    {
+      "hits_at_5": 19,
+      "hits_at_10": 19,
+      "recall_at_5": 0.95,
+      "recall_at_10": 0.95,
+      "ef_search": 10,
+      "median_query_ms": 0.2686874995561084,
+      "mean_query_ms": 0.2792542998577119,
+      "details": [
+        {
+          "query_id": "Q01",
+          "query": "Do gravitational waves of equal amplitude transport different energy if their frequencies differ?",
+          "relevant_chunk_id": "astronomy-q53544-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q53544-c0000",
+            "astronomy-q54825-c0000",
+            "astronomy-q53923-c0000",
+            "astronomy-q53873-c0000",
+            "astronomy-q53654-c0000",
+            "astronomy-q53544-c0001",
+            "astronomy-q54825-c0001",
+            "astronomy-q53613-c0000",
+            "astronomy-q53613-c0001",
+            "astronomy-q54358-c0001"
+          ],
+          "cosine_similarities": [
+            0.5405284762382507,
+            0.5149086117744446,
+            0.5143453478813171,
+            0.5140310525894165,
+            0.4743300676345825,
+            0.46491026878356934,
+            0.4634953737258911,
+            0.437674880027771,
+            0.4313478469848633,
+            0.4256906509399414
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "query": "How does the power per unit area of a sinusoidal gravity wave scale with its amplitude?",
+          "relevant_chunk_id": "astronomy-q53544-c0001",
+          "rank": 5,
+          "retrieved_ids": [
+            "astronomy-q53544-c0000",
+            "astronomy-q54825-c0000",
+            "astronomy-q54825-c0001",
+            "astronomy-q53613-c0001",
+            "astronomy-q53544-c0001",
+            "astronomy-q53873-c0000",
+            "astronomy-q58767-c0001",
+            "astronomy-q58497-c0001",
+            "astronomy-q48610-c0000",
+            "astronomy-q53654-c0000"
+          ],
+          "cosine_similarities": [
+            0.6045947670936584,
+            0.5911729335784912,
+            0.5582656264305115,
+            0.49840545654296875,
+            0.4859684705734253,
+            0.4535563588142395,
+            0.4150187373161316,
+            0.40657758712768555,
+            0.37836170196533203,
+            0.36551380157470703
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "query": "How did quasars and the dropout method change the history of the highest measured cosmic redshift?",
+          "relevant_chunk_id": "astronomy-q61332-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61332-c0000",
+            "astronomy-q53761-c0000",
+            "astronomy-q61173-c0000",
+            "astronomy-q53761-c0001",
+            "astronomy-q58859-c0000",
+            "astronomy-q48985-c0003",
+            "astronomy-q58859-c0001",
+            "astronomy-q58924-c0003",
+            "astronomy-q55837-c0000",
+            "astronomy-q53113-c0000"
+          ],
+          "cosine_similarities": [
+            0.597754955291748,
+            0.5970125794410706,
+            0.5911214351654053,
+            0.5837926864624023,
+            0.5797282457351685,
+            0.5469508767127991,
+            0.5387694835662842,
+            0.5377869606018066,
+            0.5325867533683777,
+            0.5305610299110413
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "query": "Why is an exponential law a poor long-term description of progress in discovering distant galaxies?",
+          "relevant_chunk_id": "astronomy-q61332-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61332-c0001",
+            "astronomy-q61945-c0000",
+            "astronomy-q48985-c0002",
+            "astronomy-q58924-c0003",
+            "astronomy-q61945-c0003",
+            "astronomy-q55837-c0001",
+            "astronomy-q55540-c0001",
+            "astronomy-q61258-c0002",
+            "astronomy-q59997-c0000",
+            "astronomy-q61945-c0002"
+          ],
+          "cosine_similarities": [
+            0.5968595743179321,
+            0.5620982646942139,
+            0.5352413654327393,
+            0.5210380554199219,
+            0.5187593698501587,
+            0.5171520113945007,
+            0.5003213882446289,
+            0.5000715255737305,
+            0.49803757667541504,
+            0.49328434467315674
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "query": "Why do political time zones bend around settlements rather than follow lines of longitude?",
+          "relevant_chunk_id": "astronomy-q59305-c0001",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q59305-c0000",
+            "astronomy-q59305-c0001",
+            "astronomy-q58985-c0002",
+            "astronomy-q59305-c0005",
+            "astronomy-q55703-c0007",
+            "astronomy-q59305-c0002",
+            "astronomy-q59305-c0004",
+            "astronomy-q59007-c0000",
+            "astronomy-q55703-c0006",
+            "astronomy-q59337-c0000"
+          ],
+          "cosine_similarities": [
+            0.6113608479499817,
+            0.5433720946311951,
+            0.4838578701019287,
+            0.47009384632110596,
+            0.4657971262931824,
+            0.4595564603805542,
+            0.4538160562515259,
+            0.4491788148880005,
+            0.4456714987754822,
+            0.4384472966194153
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "query": "What orbital and axial factors make the apparent solar day differ from 24 hours?",
+          "relevant_chunk_id": "astronomy-q59305-c0004",
+          "rank": 3,
+          "retrieved_ids": [
+            "astronomy-q55703-c0007",
+            "astronomy-q55703-c0005",
+            "astronomy-q59305-c0004",
+            "astronomy-q55704-c0003",
+            "astronomy-q55703-c0004",
+            "astronomy-q49557-c0003",
+            "astronomy-q51886-c0001",
+            "astronomy-q55703-c0003",
+            "astronomy-q55703-c0014",
+            "astronomy-q54319-c0001"
+          ],
+          "cosine_similarities": [
+            0.6656044721603394,
+            0.6448807716369629,
+            0.6436903476715088,
+            0.6416983008384705,
+            0.6318941116333008,
+            0.6062721014022827,
+            0.6047351956367493,
+            0.5954603552818298,
+            0.5948871374130249,
+            0.5940313339233398
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "query": "Will the solar tidal torque necessarily dominate the lunar torque before Earth synchronizes with the Moon?",
+          "relevant_chunk_id": "astronomy-q54287-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54287-c0001",
+            "astronomy-q54287-c0000",
+            "astronomy-q54287-c0002",
+            "astronomy-q54179-c0000",
+            "astronomy-q59497-c0001",
+            "astronomy-q55342-c0000",
+            "astronomy-q58649-c0000",
+            "astronomy-q58649-c0001",
+            "astronomy-q51066-c0001",
+            "astronomy-q51066-c0000"
+          ],
+          "cosine_similarities": [
+            0.7920216917991638,
+            0.7124412655830383,
+            0.6426092386245728,
+            0.5929659008979797,
+            0.5806215405464172,
+            0.5765013694763184,
+            0.5505259037017822,
+            0.5384624600410461,
+            0.5344204306602478,
+            0.5268333554267883
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "query": "Is there enough time for Earth's spin to become synchronized with the Moon before the Sun turns into a red giant?",
+          "relevant_chunk_id": "astronomy-q54287-c0002",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54287-c0002",
+            "astronomy-q54287-c0001",
+            "astronomy-q49103-c0001",
+            "astronomy-q54287-c0000",
+            "astronomy-q49103-c0000",
+            "astronomy-q58649-c0001",
+            "astronomy-q58649-c0000",
+            "astronomy-q57012-c0002",
+            "astronomy-q61225-c0000",
+            "astronomy-q59497-c0001"
+          ],
+          "cosine_similarities": [
+            0.6518341898918152,
+            0.6242032647132874,
+            0.5625096559524536,
+            0.5522406101226807,
+            0.5326306223869324,
+            0.5272775292396545,
+            0.523127019405365,
+            0.5181398391723633,
+            0.5069348216056824,
+            0.4744619131088257
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "query": "Why does ADS list only an abstract of Ralph Curtiss's 1925 stellar research?",
+          "relevant_chunk_id": "astronomy-q57960-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57960-c0000",
+            "astronomy-q49655-c0001",
+            "astronomy-q49655-c0000",
+            "astronomy-q55894-c0004",
+            "astronomy-q57318-c0001",
+            "astronomy-q57318-c0000",
+            "astronomy-q55894-c0000",
+            "astronomy-q55894-c0002",
+            "astronomy-q55894-c0001",
+            "astronomy-q53821-c0000"
+          ],
+          "cosine_similarities": [
+            0.7963718771934509,
+            0.39774107933044434,
+            0.374647855758667,
+            0.3692328929901123,
+            0.3659951686859131,
+            0.3628912568092346,
+            0.3579028248786926,
+            0.3527700901031494,
+            0.3479461669921875,
+            0.34281784296035767
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "query": "Where did Curtiss's unpublished observations of Be stars eventually appear?",
+          "relevant_chunk_id": "astronomy-q57960-c0000",
+          "rank": null,
+          "retrieved_ids": [
+            "astronomy-q61954-c0000",
+            "astronomy-q48155-c0001",
+            "astronomy-q55894-c0001",
+            "astronomy-q54279-c0000",
+            "astronomy-q51621-c0000",
+            "astronomy-q49655-c0000",
+            "astronomy-q54279-c0001",
+            "astronomy-q55894-c0000",
+            "astronomy-q49655-c0001",
+            "astronomy-q54279-c0002"
+          ],
+          "cosine_similarities": [
+            0.4481072425842285,
+            0.4265064597129822,
+            0.42365580797195435,
+            0.4193774461746216,
+            0.41791266202926636,
+            0.41666126251220703,
+            0.41564691066741943,
+            0.4148346185684204,
+            0.41334766149520874,
+            0.41222190856933594
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "query": "For roughly how long can the lunar disk remain above the horizon in polar regions without refraction?",
+          "relevant_chunk_id": "astronomy-q57586-c0000",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q57586-c0002",
+            "astronomy-q57586-c0000",
+            "astronomy-q57586-c0001",
+            "astronomy-q54574-c0001",
+            "astronomy-q59957-c0000",
+            "astronomy-q57588-c0001",
+            "astronomy-q59919-c0001",
+            "astronomy-q61305-c0000",
+            "astronomy-q55704-c0004",
+            "astronomy-q59919-c0000"
+          ],
+          "cosine_similarities": [
+            0.6391409039497375,
+            0.5956628918647766,
+            0.5749878883361816,
+            0.5517721772193909,
+            0.5428984761238098,
+            0.49714112281799316,
+            0.48532116413116455,
+            0.47822070121765137,
+            0.4713907241821289,
+            0.467413067817688
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "query": "Why can lunar visibility at the South Pole last longer than the interval of negative geocentric declination?",
+          "relevant_chunk_id": "astronomy-q57586-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57586-c0001",
+            "astronomy-q57586-c0002",
+            "astronomy-q57586-c0000",
+            "astronomy-q59322-c0001",
+            "astronomy-q59919-c0000",
+            "astronomy-q48703-c0001",
+            "astronomy-q61432-c0001",
+            "astronomy-q54370-c0000",
+            "astronomy-q48703-c0000",
+            "astronomy-q55082-c0001"
+          ],
+          "cosine_similarities": [
+            0.6821334958076477,
+            0.6611108779907227,
+            0.6203659176826477,
+            0.5498270392417908,
+            0.5394545793533325,
+            0.5355340838432312,
+            0.5352794528007507,
+            0.534998893737793,
+            0.5276287198066711,
+            0.52734375
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "query": "What physical properties of Earth cause variations in the illumination of the Moon's dark side?",
+          "relevant_chunk_id": "astronomy-q57638-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57638-c0001",
+            "astronomy-q57638-c0000",
+            "astronomy-q49825-c0000",
+            "astronomy-q57638-c0002",
+            "astronomy-q51886-c0002",
+            "astronomy-q57638-c0004",
+            "astronomy-q58774-c0001",
+            "astronomy-q49825-c0001",
+            "astronomy-q59110-c0000",
+            "astronomy-q58774-c0000"
+          ],
+          "cosine_similarities": [
+            0.7079067826271057,
+            0.6602863669395447,
+            0.6190037131309509,
+            0.6167095303535461,
+            0.6132439374923706,
+            0.5818707346916199,
+            0.5807994604110718,
+            0.5688794255256653,
+            0.5584620237350464,
+            0.552729070186615
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "query": "How much has modern city lighting increased the terrestrial light reflected onto the Moon compared with reflected sunlight?",
+          "relevant_chunk_id": "astronomy-q57638-c0003",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57638-c0003",
+            "astronomy-q57638-c0004",
+            "astronomy-q59110-c0000",
+            "astronomy-q57638-c0000",
+            "astronomy-q57638-c0001",
+            "astronomy-q57638-c0002",
+            "astronomy-q48703-c0000",
+            "astronomy-q59110-c0001",
+            "astronomy-q58774-c0000",
+            "astronomy-q58774-c0001"
+          ],
+          "cosine_similarities": [
+            0.6887772083282471,
+            0.6503871083259583,
+            0.6430708169937134,
+            0.6147971153259277,
+            0.585280179977417,
+            0.5834133625030518,
+            0.5688533186912537,
+            0.5602576732635498,
+            0.5443180203437805,
+            0.5339290499687195
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "query": "Why does cold atomic hydrogen produce a narrow radio spectral feature at 21 centimetres?",
+          "relevant_chunk_id": "astronomy-q55841-c0004",
+          "rank": 4,
+          "retrieved_ids": [
+            "astronomy-q60121-c0001",
+            "astronomy-q51751-c0001",
+            "astronomy-q51322-c0000",
+            "astronomy-q55841-c0004",
+            "astronomy-q55841-c0005",
+            "astronomy-q60121-c0000",
+            "astronomy-q58651-c0000",
+            "astronomy-q58651-c0001",
+            "astronomy-q49906-c0002",
+            "astronomy-q51322-c0001"
+          ],
+          "cosine_similarities": [
+            0.6219953894615173,
+            0.6112102270126343,
+            0.5923417806625366,
+            0.564942479133606,
+            0.5508419275283813,
+            0.5438268780708313,
+            0.5433474183082581,
+            0.5412788391113281,
+            0.5375092625617981,
+            0.5261508822441101
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "query": "How can the Doppler shift of the neutral hydrogen emission line reveal the mass of a starless galaxy?",
+          "relevant_chunk_id": "astronomy-q55841-c0005",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q55841-c0005",
+            "astronomy-q54682-c0001",
+            "astronomy-q55841-c0001",
+            "astronomy-q58924-c0002",
+            "astronomy-q55841-c0000",
+            "astronomy-q50818-c0001",
+            "astronomy-q54682-c0000",
+            "astronomy-q54258-c0001",
+            "astronomy-q48993-c0001",
+            "astronomy-q55018-c0000"
+          ],
+          "cosine_similarities": [
+            0.5822831988334656,
+            0.5593898296356201,
+            0.5295256972312927,
+            0.5189871191978455,
+            0.5183045268058777,
+            0.5036669373512268,
+            0.4954102039337158,
+            0.4918959140777588,
+            0.48876070976257324,
+            0.487194299697876
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "query": "Why could a published differential comoving volume curve have the correct shape but a much smaller magnitude than my calculation?",
+          "relevant_chunk_id": "astronomy-q54336-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54336-c0001",
+            "astronomy-q54336-c0000",
+            "astronomy-q53047-c0001",
+            "astronomy-q54655-c0001",
+            "astronomy-q61295-c0000",
+            "astronomy-q53047-c0000",
+            "astronomy-q55870-c0001",
+            "astronomy-q54655-c0002",
+            "astronomy-q54655-c0003",
+            "astronomy-q55663-c0002"
+          ],
+          "cosine_similarities": [
+            0.5893473029136658,
+            0.48237812519073486,
+            0.46108442544937134,
+            0.44187474250793457,
+            0.4395672082901001,
+            0.42692112922668457,
+            0.41043949127197266,
+            0.4094957113265991,
+            0.39501655101776123,
+            0.39341187477111816
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "query": "What does a unit-area normalization mean when plotting volume distributions against redshift?",
+          "relevant_chunk_id": "astronomy-q54336-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54336-c0001",
+            "astronomy-q54336-c0000",
+            "astronomy-q53844-c0001",
+            "astronomy-q55924-c0003",
+            "astronomy-q58767-c0001",
+            "astronomy-q61173-c0001",
+            "astronomy-q58758-c0001",
+            "astronomy-q55924-c0004",
+            "astronomy-q54056-c0000",
+            "astronomy-q61173-c0000"
+          ],
+          "cosine_similarities": [
+            0.6391040682792664,
+            0.48215317726135254,
+            0.4624149203300476,
+            0.4363943338394165,
+            0.43420594930648804,
+            0.4268333911895752,
+            0.41672325134277344,
+            0.408083975315094,
+            0.40660083293914795,
+            0.40525221824645996
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "query": "Why did the HabCat catalogue exclude Alpha Centauri based on the changing irradiance in a binary system?",
+          "relevant_chunk_id": "astronomy-q61905-c0002",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61905-c0002",
+            "astronomy-q61905-c0003",
+            "astronomy-q61905-c0004",
+            "astronomy-q61905-c0001",
+            "astronomy-q61905-c0005",
+            "astronomy-q61905-c0000",
+            "astronomy-q59303-c0000",
+            "astronomy-q59698-c0001",
+            "astronomy-q51285-c0001",
+            "astronomy-q55533-c0001"
+          ],
+          "cosine_similarities": [
+            0.6796047687530518,
+            0.5783677101135254,
+            0.5492799282073975,
+            0.5034576654434204,
+            0.4580892324447632,
+            0.448944091796875,
+            0.39710861444473267,
+            0.3776354193687439,
+            0.3773149251937866,
+            0.3593660593032837
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "query": "What stellar property led HabCat to exclude Epsilon Indi as a potential SETI target?",
+          "relevant_chunk_id": "astronomy-q61905-c0003",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q61905-c0002",
+            "astronomy-q61905-c0003",
+            "astronomy-q61905-c0005",
+            "astronomy-q61905-c0000",
+            "astronomy-q61905-c0004",
+            "astronomy-q61905-c0001",
+            "astronomy-q49335-c0002",
+            "astronomy-q48316-c0001",
+            "astronomy-q55533-c0001",
+            "astronomy-q59303-c0000"
+          ],
+          "cosine_similarities": [
+            0.6018239259719849,
+            0.5916754007339478,
+            0.5863931179046631,
+            0.5423871278762817,
+            0.5329653024673462,
+            0.4968379735946655,
+            0.4216456413269043,
+            0.4075899124145508,
+            0.3902848958969116,
+            0.3888760805130005
+          ]
+        }
+      ],
+      "index_bytes": 50282276,
+      "build_seconds": 2.53857758400045,
+      "collection_path": "lab3-20261229T194514-147778Z/ef-10"
+    },
+    {
+      "hits_at_5": 20,
+      "hits_at_10": 20,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "ef_search": 50,
+      "median_query_ms": 0.4230835002090316,
+      "mean_query_ms": 0.43844379997608485,
+      "details": [
+        {
+          "query_id": "Q01",
+          "query": "Do gravitational waves of equal amplitude transport different energy if their frequencies differ?",
+          "relevant_chunk_id": "astronomy-q53544-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q53544-c0000",
+            "astronomy-q54825-c0000",
+            "astronomy-q53923-c0000",
+            "astronomy-q53873-c0000",
+            "astronomy-q53654-c0000",
+            "astronomy-q53544-c0001",
+            "astronomy-q54825-c0001",
+            "astronomy-q53613-c0000",
+            "astronomy-q53613-c0001",
+            "astronomy-q54358-c0001"
+          ],
+          "cosine_similarities": [
+            0.5405284762382507,
+            0.5149086117744446,
+            0.5143453478813171,
+            0.5140310525894165,
+            0.4743300676345825,
+            0.46491026878356934,
+            0.4634953737258911,
+            0.437674880027771,
+            0.4313478469848633,
+            0.4256906509399414
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "query": "How does the power per unit area of a sinusoidal gravity wave scale with its amplitude?",
+          "relevant_chunk_id": "astronomy-q53544-c0001",
+          "rank": 5,
+          "retrieved_ids": [
+            "astronomy-q53544-c0000",
+            "astronomy-q54825-c0000",
+            "astronomy-q54825-c0001",
+            "astronomy-q53613-c0001",
+            "astronomy-q53544-c0001",
+            "astronomy-q53873-c0000",
+            "astronomy-q58767-c0001",
+            "astronomy-q58497-c0001",
+            "astronomy-q48610-c0000",
+            "astronomy-q53654-c0000"
+          ],
+          "cosine_similarities": [
+            0.6045947670936584,
+            0.5911729335784912,
+            0.5582656264305115,
+            0.49840545654296875,
+            0.4859684705734253,
+            0.4535563588142395,
+            0.4150187373161316,
+            0.40657758712768555,
+            0.37836170196533203,
+            0.36551380157470703
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "query": "How did quasars and the dropout method change the history of the highest measured cosmic redshift?",
+          "relevant_chunk_id": "astronomy-q61332-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61332-c0000",
+            "astronomy-q53761-c0000",
+            "astronomy-q61173-c0000",
+            "astronomy-q53761-c0001",
+            "astronomy-q58859-c0000",
+            "astronomy-q48985-c0003",
+            "astronomy-q58859-c0001",
+            "astronomy-q58924-c0003",
+            "astronomy-q55837-c0000",
+            "astronomy-q53113-c0000"
+          ],
+          "cosine_similarities": [
+            0.597754955291748,
+            0.5970125794410706,
+            0.5911214351654053,
+            0.5837926864624023,
+            0.5797282457351685,
+            0.5469508767127991,
+            0.5387694835662842,
+            0.5377869606018066,
+            0.5325867533683777,
+            0.5305610299110413
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "query": "Why is an exponential law a poor long-term description of progress in discovering distant galaxies?",
+          "relevant_chunk_id": "astronomy-q61332-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61332-c0001",
+            "astronomy-q61945-c0000",
+            "astronomy-q48985-c0002",
+            "astronomy-q54169-c0001",
+            "astronomy-q58924-c0003",
+            "astronomy-q61945-c0003",
+            "astronomy-q55837-c0001",
+            "astronomy-q55540-c0001",
+            "astronomy-q61258-c0002",
+            "astronomy-q59997-c0000"
+          ],
+          "cosine_similarities": [
+            0.5968595743179321,
+            0.5620982646942139,
+            0.5352413654327393,
+            0.5255551338195801,
+            0.5210380554199219,
+            0.5187593698501587,
+            0.5171520113945007,
+            0.5003213882446289,
+            0.5000715255737305,
+            0.49803757667541504
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "query": "Why do political time zones bend around settlements rather than follow lines of longitude?",
+          "relevant_chunk_id": "astronomy-q59305-c0001",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q59305-c0000",
+            "astronomy-q59305-c0001",
+            "astronomy-q58985-c0002",
+            "astronomy-q59305-c0005",
+            "astronomy-q55703-c0007",
+            "astronomy-q59305-c0002",
+            "astronomy-q59305-c0004",
+            "astronomy-q59007-c0000",
+            "astronomy-q55703-c0008",
+            "astronomy-q55703-c0009"
+          ],
+          "cosine_similarities": [
+            0.6113608479499817,
+            0.5433720946311951,
+            0.4838578701019287,
+            0.47009384632110596,
+            0.4657971262931824,
+            0.4595564603805542,
+            0.4538160562515259,
+            0.4491788148880005,
+            0.44898712635040283,
+            0.44887101650238037
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "query": "What orbital and axial factors make the apparent solar day differ from 24 hours?",
+          "relevant_chunk_id": "astronomy-q59305-c0004",
+          "rank": 3,
+          "retrieved_ids": [
+            "astronomy-q55703-c0007",
+            "astronomy-q55703-c0005",
+            "astronomy-q59305-c0004",
+            "astronomy-q55704-c0003",
+            "astronomy-q55703-c0004",
+            "astronomy-q49557-c0003",
+            "astronomy-q51886-c0001",
+            "astronomy-q55703-c0003",
+            "astronomy-q55703-c0014",
+            "astronomy-q54319-c0001"
+          ],
+          "cosine_similarities": [
+            0.6656044721603394,
+            0.6448807716369629,
+            0.6436903476715088,
+            0.6416983008384705,
+            0.6318941116333008,
+            0.6062721014022827,
+            0.6047351956367493,
+            0.5954603552818298,
+            0.5948871374130249,
+            0.5940313339233398
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "query": "Will the solar tidal torque necessarily dominate the lunar torque before Earth synchronizes with the Moon?",
+          "relevant_chunk_id": "astronomy-q54287-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54287-c0001",
+            "astronomy-q54287-c0000",
+            "astronomy-q54287-c0002",
+            "astronomy-q54179-c0000",
+            "astronomy-q59497-c0001",
+            "astronomy-q55342-c0000",
+            "astronomy-q58649-c0000",
+            "astronomy-q58649-c0001",
+            "astronomy-q51066-c0001",
+            "astronomy-q51066-c0000"
+          ],
+          "cosine_similarities": [
+            0.7920216917991638,
+            0.7124412655830383,
+            0.6426092386245728,
+            0.5929659008979797,
+            0.5806215405464172,
+            0.5765013694763184,
+            0.5505259037017822,
+            0.5384624600410461,
+            0.5344204306602478,
+            0.5268333554267883
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "query": "Is there enough time for Earth's spin to become synchronized with the Moon before the Sun turns into a red giant?",
+          "relevant_chunk_id": "astronomy-q54287-c0002",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54287-c0002",
+            "astronomy-q54287-c0001",
+            "astronomy-q49103-c0001",
+            "astronomy-q54287-c0000",
+            "astronomy-q49103-c0000",
+            "astronomy-q58649-c0001",
+            "astronomy-q58649-c0000",
+            "astronomy-q57012-c0002",
+            "astronomy-q61225-c0000",
+            "astronomy-q59497-c0001"
+          ],
+          "cosine_similarities": [
+            0.6518341898918152,
+            0.6242032647132874,
+            0.5625096559524536,
+            0.5522406101226807,
+            0.5326306223869324,
+            0.5272775292396545,
+            0.523127019405365,
+            0.5181398391723633,
+            0.5069348216056824,
+            0.4744619131088257
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "query": "Why does ADS list only an abstract of Ralph Curtiss's 1925 stellar research?",
+          "relevant_chunk_id": "astronomy-q57960-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57960-c0000",
+            "astronomy-q49655-c0001",
+            "astronomy-q49655-c0000",
+            "astronomy-q55894-c0004",
+            "astronomy-q57318-c0001",
+            "astronomy-q57318-c0000",
+            "astronomy-q48155-c0000",
+            "astronomy-q55894-c0000",
+            "astronomy-q55894-c0002",
+            "astronomy-q53766-c0002"
+          ],
+          "cosine_similarities": [
+            0.7963718771934509,
+            0.39774107933044434,
+            0.374647855758667,
+            0.3692328929901123,
+            0.3659951686859131,
+            0.3628912568092346,
+            0.360171914100647,
+            0.3579028248786926,
+            0.3527700901031494,
+            0.34813374280929565
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "query": "Where did Curtiss's unpublished observations of Be stars eventually appear?",
+          "relevant_chunk_id": "astronomy-q57960-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57960-c0000",
+            "astronomy-q61954-c0000",
+            "astronomy-q48155-c0001",
+            "astronomy-q55894-c0001",
+            "astronomy-q54279-c0000",
+            "astronomy-q50162-c0002",
+            "astronomy-q51621-c0000",
+            "astronomy-q49655-c0000",
+            "astronomy-q54279-c0001",
+            "astronomy-q55894-c0000"
+          ],
+          "cosine_similarities": [
+            0.6281726956367493,
+            0.4481072425842285,
+            0.4265064597129822,
+            0.42365580797195435,
+            0.4193774461746216,
+            0.4188786745071411,
+            0.41791266202926636,
+            0.41666126251220703,
+            0.41564691066741943,
+            0.4148346185684204
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "query": "For roughly how long can the lunar disk remain above the horizon in polar regions without refraction?",
+          "relevant_chunk_id": "astronomy-q57586-c0000",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q57586-c0002",
+            "astronomy-q57586-c0000",
+            "astronomy-q57586-c0001",
+            "astronomy-q54574-c0001",
+            "astronomy-q59957-c0000",
+            "astronomy-q57588-c0001",
+            "astronomy-q59919-c0001",
+            "astronomy-q61305-c0000",
+            "astronomy-q55704-c0004",
+            "astronomy-q59919-c0000"
+          ],
+          "cosine_similarities": [
+            0.6391409039497375,
+            0.5956628918647766,
+            0.5749878883361816,
+            0.5517721772193909,
+            0.5428984761238098,
+            0.49714112281799316,
+            0.48532116413116455,
+            0.47822070121765137,
+            0.4713907241821289,
+            0.467413067817688
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "query": "Why can lunar visibility at the South Pole last longer than the interval of negative geocentric declination?",
+          "relevant_chunk_id": "astronomy-q57586-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57586-c0001",
+            "astronomy-q57586-c0002",
+            "astronomy-q57586-c0000",
+            "astronomy-q59322-c0001",
+            "astronomy-q59919-c0000",
+            "astronomy-q48703-c0001",
+            "astronomy-q61432-c0001",
+            "astronomy-q54370-c0000",
+            "astronomy-q50940-c0001",
+            "astronomy-q48703-c0000"
+          ],
+          "cosine_similarities": [
+            0.6821334958076477,
+            0.6611108779907227,
+            0.6203659176826477,
+            0.5498270392417908,
+            0.5394545793533325,
+            0.5355340838432312,
+            0.5352794528007507,
+            0.534998893737793,
+            0.5343717932701111,
+            0.5276287198066711
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "query": "What physical properties of Earth cause variations in the illumination of the Moon's dark side?",
+          "relevant_chunk_id": "astronomy-q57638-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57638-c0001",
+            "astronomy-q57638-c0000",
+            "astronomy-q49825-c0000",
+            "astronomy-q57638-c0002",
+            "astronomy-q51886-c0002",
+            "astronomy-q57638-c0004",
+            "astronomy-q58774-c0001",
+            "astronomy-q49825-c0001",
+            "astronomy-q59110-c0000",
+            "astronomy-q58774-c0000"
+          ],
+          "cosine_similarities": [
+            0.7079067826271057,
+            0.6602863669395447,
+            0.6190037131309509,
+            0.6167095303535461,
+            0.6132439374923706,
+            0.5818707346916199,
+            0.5807994604110718,
+            0.5688794255256653,
+            0.5584620237350464,
+            0.552729070186615
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "query": "How much has modern city lighting increased the terrestrial light reflected onto the Moon compared with reflected sunlight?",
+          "relevant_chunk_id": "astronomy-q57638-c0003",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57638-c0003",
+            "astronomy-q57638-c0004",
+            "astronomy-q59110-c0000",
+            "astronomy-q57638-c0000",
+            "astronomy-q57638-c0001",
+            "astronomy-q57638-c0002",
+            "astronomy-q48703-c0000",
+            "astronomy-q59110-c0001",
+            "astronomy-q58774-c0000",
+            "astronomy-q58774-c0001"
+          ],
+          "cosine_similarities": [
+            0.6887772083282471,
+            0.6503871083259583,
+            0.6430708169937134,
+            0.6147971153259277,
+            0.585280179977417,
+            0.5834133625030518,
+            0.5688533186912537,
+            0.5602576732635498,
+            0.5443180203437805,
+            0.5339290499687195
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "query": "Why does cold atomic hydrogen produce a narrow radio spectral feature at 21 centimetres?",
+          "relevant_chunk_id": "astronomy-q55841-c0004",
+          "rank": 4,
+          "retrieved_ids": [
+            "astronomy-q60121-c0001",
+            "astronomy-q51751-c0001",
+            "astronomy-q51322-c0000",
+            "astronomy-q55841-c0004",
+            "astronomy-q55841-c0005",
+            "astronomy-q60121-c0000",
+            "astronomy-q58651-c0000",
+            "astronomy-q58651-c0001",
+            "astronomy-q49906-c0002",
+            "astronomy-q51322-c0001"
+          ],
+          "cosine_similarities": [
+            0.6219953894615173,
+            0.6112102270126343,
+            0.5923417806625366,
+            0.564942479133606,
+            0.5508419275283813,
+            0.5438268780708313,
+            0.5433474183082581,
+            0.5412788391113281,
+            0.5375092625617981,
+            0.5261508822441101
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "query": "How can the Doppler shift of the neutral hydrogen emission line reveal the mass of a starless galaxy?",
+          "relevant_chunk_id": "astronomy-q55841-c0005",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q55841-c0005",
+            "astronomy-q54682-c0001",
+            "astronomy-q55841-c0001",
+            "astronomy-q58924-c0002",
+            "astronomy-q55841-c0000",
+            "astronomy-q50818-c0001",
+            "astronomy-q54682-c0000",
+            "astronomy-q51407-c0000",
+            "astronomy-q54258-c0001",
+            "astronomy-q48993-c0001"
+          ],
+          "cosine_similarities": [
+            0.5822831988334656,
+            0.5593898296356201,
+            0.5295256972312927,
+            0.5189871191978455,
+            0.5183045268058777,
+            0.5036669373512268,
+            0.4954102039337158,
+            0.4929601550102234,
+            0.4918959140777588,
+            0.48876070976257324
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "query": "Why could a published differential comoving volume curve have the correct shape but a much smaller magnitude than my calculation?",
+          "relevant_chunk_id": "astronomy-q54336-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54336-c0001",
+            "astronomy-q54336-c0000",
+            "astronomy-q53047-c0001",
+            "astronomy-q54655-c0001",
+            "astronomy-q61295-c0000",
+            "astronomy-q53047-c0000",
+            "astronomy-q55870-c0001",
+            "astronomy-q54655-c0002",
+            "astronomy-q54655-c0003",
+            "astronomy-q55663-c0002"
+          ],
+          "cosine_similarities": [
+            0.5893473029136658,
+            0.48237812519073486,
+            0.46108442544937134,
+            0.44187474250793457,
+            0.4395672082901001,
+            0.42692112922668457,
+            0.41043949127197266,
+            0.4094957113265991,
+            0.39501655101776123,
+            0.39341187477111816
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "query": "What does a unit-area normalization mean when plotting volume distributions against redshift?",
+          "relevant_chunk_id": "astronomy-q54336-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54336-c0001",
+            "astronomy-q54336-c0000",
+            "astronomy-q53844-c0001",
+            "astronomy-q55924-c0003",
+            "astronomy-q58767-c0001",
+            "astronomy-q54589-c0000",
+            "astronomy-q61173-c0001",
+            "astronomy-q58758-c0001",
+            "astronomy-q59912-c0000",
+            "astronomy-q55837-c0000"
+          ],
+          "cosine_similarities": [
+            0.6391040682792664,
+            0.48215317726135254,
+            0.4624149203300476,
+            0.4363943338394165,
+            0.43420594930648804,
+            0.43257373571395874,
+            0.4268333911895752,
+            0.41672325134277344,
+            0.4163416028022766,
+            0.4118891954421997
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "query": "Why did the HabCat catalogue exclude Alpha Centauri based on the changing irradiance in a binary system?",
+          "relevant_chunk_id": "astronomy-q61905-c0002",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61905-c0002",
+            "astronomy-q61905-c0003",
+            "astronomy-q61905-c0004",
+            "astronomy-q61905-c0001",
+            "astronomy-q61905-c0005",
+            "astronomy-q61905-c0000",
+            "astronomy-q59303-c0000",
+            "astronomy-q58859-c0001",
+            "astronomy-q59698-c0001",
+            "astronomy-q51285-c0001"
+          ],
+          "cosine_similarities": [
+            0.6796047687530518,
+            0.5783677101135254,
+            0.5492799282073975,
+            0.5034576654434204,
+            0.4580892324447632,
+            0.448944091796875,
+            0.39710861444473267,
+            0.3951755166053772,
+            0.3776354193687439,
+            0.3773149251937866
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "query": "What stellar property led HabCat to exclude Epsilon Indi as a potential SETI target?",
+          "relevant_chunk_id": "astronomy-q61905-c0003",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q61905-c0002",
+            "astronomy-q61905-c0003",
+            "astronomy-q61905-c0005",
+            "astronomy-q61905-c0000",
+            "astronomy-q61905-c0004",
+            "astronomy-q61905-c0001",
+            "astronomy-q49335-c0002",
+            "astronomy-q48316-c0001",
+            "astronomy-q55533-c0001",
+            "astronomy-q59303-c0000"
+          ],
+          "cosine_similarities": [
+            0.6018239259719849,
+            0.5916754007339478,
+            0.5863931179046631,
+            0.5423871278762817,
+            0.5329653024673462,
+            0.4968379735946655,
+            0.4216456413269043,
+            0.4075899124145508,
+            0.3902848958969116,
+            0.3888760805130005
+          ]
+        }
+      ],
+      "index_bytes": 50294564,
+      "build_seconds": 1.8743442919985682,
+      "collection_path": "lab3-20261229T194514-147778Z/ef-50"
+    },
+    {
+      "hits_at_5": 20,
+      "hits_at_10": 20,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "ef_search": 100,
+      "median_query_ms": 0.5951880011707544,
+      "mean_query_ms": 0.5893750996619929,
+      "details": [
+        {
+          "query_id": "Q01",
+          "query": "Do gravitational waves of equal amplitude transport different energy if their frequencies differ?",
+          "relevant_chunk_id": "astronomy-q53544-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q53544-c0000",
+            "astronomy-q54825-c0000",
+            "astronomy-q53923-c0000",
+            "astronomy-q53873-c0000",
+            "astronomy-q53654-c0000",
+            "astronomy-q53544-c0001",
+            "astronomy-q54825-c0001",
+            "astronomy-q53613-c0000",
+            "astronomy-q53613-c0001",
+            "astronomy-q54358-c0001"
+          ],
+          "cosine_similarities": [
+            0.5405284762382507,
+            0.5149086117744446,
+            0.5143453478813171,
+            0.5140310525894165,
+            0.4743300676345825,
+            0.46491026878356934,
+            0.4634953737258911,
+            0.437674880027771,
+            0.4313478469848633,
+            0.4256906509399414
+          ]
+        },
+        {
+          "query_id": "Q02",
+          "query": "How does the power per unit area of a sinusoidal gravity wave scale with its amplitude?",
+          "relevant_chunk_id": "astronomy-q53544-c0001",
+          "rank": 5,
+          "retrieved_ids": [
+            "astronomy-q53544-c0000",
+            "astronomy-q54825-c0000",
+            "astronomy-q54825-c0001",
+            "astronomy-q53613-c0001",
+            "astronomy-q53544-c0001",
+            "astronomy-q53873-c0000",
+            "astronomy-q58767-c0001",
+            "astronomy-q58497-c0001",
+            "astronomy-q48610-c0000",
+            "astronomy-q53654-c0000"
+          ],
+          "cosine_similarities": [
+            0.6045947670936584,
+            0.5911729335784912,
+            0.5582656264305115,
+            0.49840545654296875,
+            0.4859684705734253,
+            0.4535563588142395,
+            0.4150187373161316,
+            0.40657758712768555,
+            0.37836170196533203,
+            0.36551380157470703
+          ]
+        },
+        {
+          "query_id": "Q03",
+          "query": "How did quasars and the dropout method change the history of the highest measured cosmic redshift?",
+          "relevant_chunk_id": "astronomy-q61332-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61332-c0000",
+            "astronomy-q53761-c0000",
+            "astronomy-q61173-c0000",
+            "astronomy-q53761-c0001",
+            "astronomy-q58859-c0000",
+            "astronomy-q48985-c0003",
+            "astronomy-q58859-c0001",
+            "astronomy-q58924-c0003",
+            "astronomy-q55837-c0000",
+            "astronomy-q53113-c0000"
+          ],
+          "cosine_similarities": [
+            0.597754955291748,
+            0.5970125794410706,
+            0.5911214351654053,
+            0.5837926864624023,
+            0.5797282457351685,
+            0.5469508767127991,
+            0.5387694835662842,
+            0.5377869606018066,
+            0.5325867533683777,
+            0.5305610299110413
+          ]
+        },
+        {
+          "query_id": "Q04",
+          "query": "Why is an exponential law a poor long-term description of progress in discovering distant galaxies?",
+          "relevant_chunk_id": "astronomy-q61332-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61332-c0001",
+            "astronomy-q61945-c0000",
+            "astronomy-q48985-c0002",
+            "astronomy-q54169-c0001",
+            "astronomy-q58924-c0003",
+            "astronomy-q61945-c0003",
+            "astronomy-q55837-c0001",
+            "astronomy-q55540-c0001",
+            "astronomy-q61258-c0002",
+            "astronomy-q59997-c0000"
+          ],
+          "cosine_similarities": [
+            0.5968595743179321,
+            0.5620982646942139,
+            0.5352413654327393,
+            0.5255551338195801,
+            0.5210380554199219,
+            0.5187593698501587,
+            0.5171520113945007,
+            0.5003213882446289,
+            0.5000715255737305,
+            0.49803757667541504
+          ]
+        },
+        {
+          "query_id": "Q05",
+          "query": "Why do political time zones bend around settlements rather than follow lines of longitude?",
+          "relevant_chunk_id": "astronomy-q59305-c0001",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q59305-c0000",
+            "astronomy-q59305-c0001",
+            "astronomy-q58985-c0002",
+            "astronomy-q59305-c0005",
+            "astronomy-q55703-c0007",
+            "astronomy-q59305-c0002",
+            "astronomy-q59305-c0004",
+            "astronomy-q59007-c0000",
+            "astronomy-q55703-c0008",
+            "astronomy-q55703-c0009"
+          ],
+          "cosine_similarities": [
+            0.6113608479499817,
+            0.5433720946311951,
+            0.4838578701019287,
+            0.47009384632110596,
+            0.4657971262931824,
+            0.4595564603805542,
+            0.4538160562515259,
+            0.4491788148880005,
+            0.44898712635040283,
+            0.44887101650238037
+          ]
+        },
+        {
+          "query_id": "Q06",
+          "query": "What orbital and axial factors make the apparent solar day differ from 24 hours?",
+          "relevant_chunk_id": "astronomy-q59305-c0004",
+          "rank": 3,
+          "retrieved_ids": [
+            "astronomy-q55703-c0007",
+            "astronomy-q55703-c0005",
+            "astronomy-q59305-c0004",
+            "astronomy-q55704-c0003",
+            "astronomy-q55703-c0004",
+            "astronomy-q49557-c0003",
+            "astronomy-q51886-c0001",
+            "astronomy-q55703-c0003",
+            "astronomy-q55703-c0014",
+            "astronomy-q54319-c0001"
+          ],
+          "cosine_similarities": [
+            0.6656044721603394,
+            0.6448807716369629,
+            0.6436903476715088,
+            0.6416983008384705,
+            0.6318941116333008,
+            0.6062721014022827,
+            0.6047351956367493,
+            0.5954603552818298,
+            0.5948871374130249,
+            0.5940313339233398
+          ]
+        },
+        {
+          "query_id": "Q07",
+          "query": "Will the solar tidal torque necessarily dominate the lunar torque before Earth synchronizes with the Moon?",
+          "relevant_chunk_id": "astronomy-q54287-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54287-c0001",
+            "astronomy-q54287-c0000",
+            "astronomy-q54287-c0002",
+            "astronomy-q54179-c0000",
+            "astronomy-q59497-c0001",
+            "astronomy-q55342-c0000",
+            "astronomy-q58649-c0000",
+            "astronomy-q58649-c0001",
+            "astronomy-q51066-c0001",
+            "astronomy-q51066-c0000"
+          ],
+          "cosine_similarities": [
+            0.7920216917991638,
+            0.7124412655830383,
+            0.6426092386245728,
+            0.5929659008979797,
+            0.5806215405464172,
+            0.5765013694763184,
+            0.5505259037017822,
+            0.5384624600410461,
+            0.5344204306602478,
+            0.5268333554267883
+          ]
+        },
+        {
+          "query_id": "Q08",
+          "query": "Is there enough time for Earth's spin to become synchronized with the Moon before the Sun turns into a red giant?",
+          "relevant_chunk_id": "astronomy-q54287-c0002",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54287-c0002",
+            "astronomy-q54287-c0001",
+            "astronomy-q49103-c0001",
+            "astronomy-q54287-c0000",
+            "astronomy-q49103-c0000",
+            "astronomy-q58649-c0001",
+            "astronomy-q58649-c0000",
+            "astronomy-q57012-c0002",
+            "astronomy-q61225-c0000",
+            "astronomy-q59497-c0001"
+          ],
+          "cosine_similarities": [
+            0.6518341898918152,
+            0.6242032647132874,
+            0.5625096559524536,
+            0.5522406101226807,
+            0.5326306223869324,
+            0.5272775292396545,
+            0.523127019405365,
+            0.5181398391723633,
+            0.5069348216056824,
+            0.4744619131088257
+          ]
+        },
+        {
+          "query_id": "Q09",
+          "query": "Why does ADS list only an abstract of Ralph Curtiss's 1925 stellar research?",
+          "relevant_chunk_id": "astronomy-q57960-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57960-c0000",
+            "astronomy-q49655-c0001",
+            "astronomy-q49655-c0000",
+            "astronomy-q55894-c0004",
+            "astronomy-q57318-c0001",
+            "astronomy-q57318-c0000",
+            "astronomy-q48155-c0000",
+            "astronomy-q55894-c0000",
+            "astronomy-q55894-c0002",
+            "astronomy-q53766-c0002"
+          ],
+          "cosine_similarities": [
+            0.7963718771934509,
+            0.39774107933044434,
+            0.374647855758667,
+            0.3692328929901123,
+            0.3659951686859131,
+            0.3628912568092346,
+            0.360171914100647,
+            0.3579028248786926,
+            0.3527700901031494,
+            0.34813374280929565
+          ]
+        },
+        {
+          "query_id": "Q10",
+          "query": "Where did Curtiss's unpublished observations of Be stars eventually appear?",
+          "relevant_chunk_id": "astronomy-q57960-c0000",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57960-c0000",
+            "astronomy-q61954-c0000",
+            "astronomy-q48155-c0001",
+            "astronomy-q55894-c0001",
+            "astronomy-q54279-c0000",
+            "astronomy-q50162-c0002",
+            "astronomy-q51621-c0000",
+            "astronomy-q49655-c0000",
+            "astronomy-q54279-c0001",
+            "astronomy-q55894-c0000"
+          ],
+          "cosine_similarities": [
+            0.6281726956367493,
+            0.4481072425842285,
+            0.4265064597129822,
+            0.42365580797195435,
+            0.4193774461746216,
+            0.4188786745071411,
+            0.41791266202926636,
+            0.41666126251220703,
+            0.41564691066741943,
+            0.4148346185684204
+          ]
+        },
+        {
+          "query_id": "Q11",
+          "query": "For roughly how long can the lunar disk remain above the horizon in polar regions without refraction?",
+          "relevant_chunk_id": "astronomy-q57586-c0000",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q57586-c0002",
+            "astronomy-q57586-c0000",
+            "astronomy-q57586-c0001",
+            "astronomy-q54574-c0001",
+            "astronomy-q59957-c0000",
+            "astronomy-q57588-c0001",
+            "astronomy-q59919-c0001",
+            "astronomy-q61305-c0000",
+            "astronomy-q55704-c0004",
+            "astronomy-q59919-c0000"
+          ],
+          "cosine_similarities": [
+            0.6391409039497375,
+            0.5956628918647766,
+            0.5749878883361816,
+            0.5517721772193909,
+            0.5428984761238098,
+            0.49714112281799316,
+            0.48532116413116455,
+            0.47822070121765137,
+            0.4713907241821289,
+            0.467413067817688
+          ]
+        },
+        {
+          "query_id": "Q12",
+          "query": "Why can lunar visibility at the South Pole last longer than the interval of negative geocentric declination?",
+          "relevant_chunk_id": "astronomy-q57586-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57586-c0001",
+            "astronomy-q57586-c0002",
+            "astronomy-q57586-c0000",
+            "astronomy-q59322-c0001",
+            "astronomy-q59919-c0000",
+            "astronomy-q48703-c0001",
+            "astronomy-q61432-c0001",
+            "astronomy-q54370-c0000",
+            "astronomy-q50940-c0001",
+            "astronomy-q48703-c0000"
+          ],
+          "cosine_similarities": [
+            0.6821334958076477,
+            0.6611108779907227,
+            0.6203659176826477,
+            0.5498270392417908,
+            0.5394545793533325,
+            0.5355340838432312,
+            0.5352794528007507,
+            0.534998893737793,
+            0.5343717932701111,
+            0.5276287198066711
+          ]
+        },
+        {
+          "query_id": "Q13",
+          "query": "What physical properties of Earth cause variations in the illumination of the Moon's dark side?",
+          "relevant_chunk_id": "astronomy-q57638-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57638-c0001",
+            "astronomy-q57638-c0000",
+            "astronomy-q49825-c0000",
+            "astronomy-q57638-c0002",
+            "astronomy-q51886-c0002",
+            "astronomy-q57638-c0004",
+            "astronomy-q58774-c0001",
+            "astronomy-q49825-c0001",
+            "astronomy-q59110-c0000",
+            "astronomy-q58774-c0000"
+          ],
+          "cosine_similarities": [
+            0.7079067826271057,
+            0.6602863669395447,
+            0.6190037131309509,
+            0.6167095303535461,
+            0.6132439374923706,
+            0.5818707346916199,
+            0.5807994604110718,
+            0.5688794255256653,
+            0.5584620237350464,
+            0.552729070186615
+          ]
+        },
+        {
+          "query_id": "Q14",
+          "query": "How much has modern city lighting increased the terrestrial light reflected onto the Moon compared with reflected sunlight?",
+          "relevant_chunk_id": "astronomy-q57638-c0003",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q57638-c0003",
+            "astronomy-q57638-c0004",
+            "astronomy-q59110-c0000",
+            "astronomy-q57638-c0000",
+            "astronomy-q57638-c0001",
+            "astronomy-q57638-c0002",
+            "astronomy-q48703-c0000",
+            "astronomy-q59110-c0001",
+            "astronomy-q58774-c0000",
+            "astronomy-q58774-c0001"
+          ],
+          "cosine_similarities": [
+            0.6887772083282471,
+            0.6503871083259583,
+            0.6430708169937134,
+            0.6147971153259277,
+            0.585280179977417,
+            0.5834133625030518,
+            0.5688533186912537,
+            0.5602576732635498,
+            0.5443180203437805,
+            0.5339290499687195
+          ]
+        },
+        {
+          "query_id": "Q15",
+          "query": "Why does cold atomic hydrogen produce a narrow radio spectral feature at 21 centimetres?",
+          "relevant_chunk_id": "astronomy-q55841-c0004",
+          "rank": 4,
+          "retrieved_ids": [
+            "astronomy-q60121-c0001",
+            "astronomy-q51751-c0001",
+            "astronomy-q51322-c0000",
+            "astronomy-q55841-c0004",
+            "astronomy-q55841-c0005",
+            "astronomy-q60121-c0000",
+            "astronomy-q58651-c0000",
+            "astronomy-q58651-c0001",
+            "astronomy-q49906-c0002",
+            "astronomy-q51322-c0001"
+          ],
+          "cosine_similarities": [
+            0.6219953894615173,
+            0.6112102270126343,
+            0.5923417806625366,
+            0.564942479133606,
+            0.5508419275283813,
+            0.5438268780708313,
+            0.5433474183082581,
+            0.5412788391113281,
+            0.5375092625617981,
+            0.5261508822441101
+          ]
+        },
+        {
+          "query_id": "Q16",
+          "query": "How can the Doppler shift of the neutral hydrogen emission line reveal the mass of a starless galaxy?",
+          "relevant_chunk_id": "astronomy-q55841-c0005",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q55841-c0005",
+            "astronomy-q54682-c0001",
+            "astronomy-q55841-c0001",
+            "astronomy-q58924-c0002",
+            "astronomy-q55841-c0000",
+            "astronomy-q50818-c0001",
+            "astronomy-q54682-c0000",
+            "astronomy-q51407-c0000",
+            "astronomy-q54258-c0001",
+            "astronomy-q48993-c0001"
+          ],
+          "cosine_similarities": [
+            0.5822831988334656,
+            0.5593898296356201,
+            0.5295256972312927,
+            0.5189871191978455,
+            0.5183045268058777,
+            0.5036669373512268,
+            0.4954102039337158,
+            0.4929601550102234,
+            0.4918959140777588,
+            0.48876070976257324
+          ]
+        },
+        {
+          "query_id": "Q17",
+          "query": "Why could a published differential comoving volume curve have the correct shape but a much smaller magnitude than my calculation?",
+          "relevant_chunk_id": "astronomy-q54336-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54336-c0001",
+            "astronomy-q54336-c0000",
+            "astronomy-q53047-c0001",
+            "astronomy-q54655-c0001",
+            "astronomy-q61295-c0000",
+            "astronomy-q53047-c0000",
+            "astronomy-q55870-c0001",
+            "astronomy-q54655-c0002",
+            "astronomy-q54655-c0003",
+            "astronomy-q55663-c0002"
+          ],
+          "cosine_similarities": [
+            0.5893473029136658,
+            0.48237812519073486,
+            0.46108442544937134,
+            0.44187474250793457,
+            0.4395672082901001,
+            0.42692112922668457,
+            0.41043949127197266,
+            0.4094957113265991,
+            0.39501655101776123,
+            0.39341187477111816
+          ]
+        },
+        {
+          "query_id": "Q18",
+          "query": "What does a unit-area normalization mean when plotting volume distributions against redshift?",
+          "relevant_chunk_id": "astronomy-q54336-c0001",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q54336-c0001",
+            "astronomy-q54336-c0000",
+            "astronomy-q53844-c0001",
+            "astronomy-q55924-c0003",
+            "astronomy-q58767-c0001",
+            "astronomy-q54589-c0000",
+            "astronomy-q61173-c0001",
+            "astronomy-q58758-c0001",
+            "astronomy-q59912-c0000",
+            "astronomy-q55837-c0000"
+          ],
+          "cosine_similarities": [
+            0.6391040682792664,
+            0.48215317726135254,
+            0.4624149203300476,
+            0.4363943338394165,
+            0.43420594930648804,
+            0.43257373571395874,
+            0.4268333911895752,
+            0.41672325134277344,
+            0.4163416028022766,
+            0.4118891954421997
+          ]
+        },
+        {
+          "query_id": "Q19",
+          "query": "Why did the HabCat catalogue exclude Alpha Centauri based on the changing irradiance in a binary system?",
+          "relevant_chunk_id": "astronomy-q61905-c0002",
+          "rank": 1,
+          "retrieved_ids": [
+            "astronomy-q61905-c0002",
+            "astronomy-q61905-c0003",
+            "astronomy-q61905-c0004",
+            "astronomy-q61905-c0001",
+            "astronomy-q61905-c0005",
+            "astronomy-q61905-c0000",
+            "astronomy-q59303-c0000",
+            "astronomy-q58859-c0001",
+            "astronomy-q59698-c0001",
+            "astronomy-q51285-c0001"
+          ],
+          "cosine_similarities": [
+            0.6796047687530518,
+            0.5783677101135254,
+            0.5492799282073975,
+            0.5034576654434204,
+            0.4580892324447632,
+            0.448944091796875,
+            0.39710861444473267,
+            0.3951755166053772,
+            0.3776354193687439,
+            0.3773149251937866
+          ]
+        },
+        {
+          "query_id": "Q20",
+          "query": "What stellar property led HabCat to exclude Epsilon Indi as a potential SETI target?",
+          "relevant_chunk_id": "astronomy-q61905-c0003",
+          "rank": 2,
+          "retrieved_ids": [
+            "astronomy-q61905-c0002",
+            "astronomy-q61905-c0003",
+            "astronomy-q61905-c0005",
+            "astronomy-q61905-c0000",
+            "astronomy-q61905-c0004",
+            "astronomy-q61905-c0001",
+            "astronomy-q49335-c0002",
+            "astronomy-q48316-c0001",
+            "astronomy-q55533-c0001",
+            "astronomy-q59303-c0000"
+          ],
+          "cosine_similarities": [
+            0.6018239259719849,
+            0.5916754007339478,
+            0.5863931179046631,
+            0.5423871278762817,
+            0.5329653024673462,
+            0.4968379735946655,
+            0.4216456413269043,
+            0.4075899124145508,
+            0.3902848958969116,
+            0.3888760805130005
+          ]
+        }
+      ],
+      "index_bytes": 50372388,
+      "build_seconds": 2.0639908330012986,
+      "collection_path": "lab3-20261229T194514-147778Z/ef-100"
+    }
+  ]
+}
