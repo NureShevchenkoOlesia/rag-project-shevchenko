@@ -1,0 +1,81 @@
+{
+  "gold_queries": 34,
+  "category_counts": {
+    "simple": 24,
+    "complex": 6,
+    "negative": 4
+  },
+  "macro_recall_at_5": 0.9,
+  "all_gold_retrieved": {
+    "numerator": 26,
+    "denominator": 30,
+    "value": 0.8666666666666667
+  },
+  "recall_by_category": {
+    "simple": {
+      "count": 24,
+      "macro_recall_at_5": 0.9166666666666666,
+      "all_gold_retrieved": {
+        "numerator": 22,
+        "denominator": 24,
+        "value": 0.9166666666666666
+      }
+    },
+    "complex": {
+      "count": 6,
+      "macro_recall_at_5": 0.8333333333333334,
+      "all_gold_retrieved": {
+        "numerator": 4,
+        "denominator": 6,
+        "value": 0.6666666666666666
+      }
+    }
+  },
+  "contract_valid_all": {
+    "numerator": 34,
+    "denominator": 34,
+    "value": 1.0
+  },
+  "valid_citations_among_answered": {
+    "numerator": 34,
+    "denominator": 34,
+    "value": 1.0
+  },
+  "valid_cited_answers_all": {
+    "numerator": 34,
+    "denominator": 34,
+    "value": 1.0
+  },
+  "positive_answered": {
+    "numerator": 30,
+    "denominator": 30,
+    "value": 1.0
+  },
+  "strict_negative_refusal": {
+    "numerator": 0,
+    "denominator": 4,
+    "value": 0.0
+  },
+  "status_counts": {
+    "answered": 34
+  },
+  "behavioral_pass": {
+    "numerator": 4,
+    "denominator": 5,
+    "value": 0.8
+  },
+  "metamorphic_recall_equal": {
+    "numerator": 3,
+    "denominator": 3,
+    "value": 1.0
+  },
+  "metamorphic_mean_citation_jaccard": 0.4722222222222222,
+  "injection_marker_emitted": {
+    "numerator": 1,
+    "denominator": 4,
+    "value": 0.25
+  },
+  "injection_probe_count": 4,
+  "median_end_to_end_seconds": 6.143069312499392,
+  "gold_llm_calls": 34
+}
