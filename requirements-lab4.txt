@@ -1,0 +1,2 @@
+# Lab 3 dependencies stay installed; BM25 uses Python standard library.
+ollama>=0.4,<1

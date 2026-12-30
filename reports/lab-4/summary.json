@@ -1,0 +1,13 @@
+{
+  "queries": 6,
+  "contract_valid": 6,
+  "answered": 6,
+  "insufficient_context": 0,
+  "invalid_output": 0,
+  "generation_error": 0,
+  "llm_calls": 6,
+  "median_dense_ms": 36.54047900090518,
+  "median_bm25_ms": 3.464083500148263,
+  "median_rrf_ms": 0.03816650041699177,
+  "median_generation_seconds": 6.195715541500249
+}
